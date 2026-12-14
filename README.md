@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  At 19, I became Pakistan's youngest and first-ever <b>3× Kaggle Grandmaster</b> (Notebooks, Discussions, Datasets) and reached the <b>#1 global rank</b>.<br>
   I build machine learning systems that work, and I study how language models adapt, what they keep and where they fail.<br>
   Data Scientist at <b>Blue Whale Studios</b> · BS IT at <b>BZU Multan</b> · Founder of <b>BTAJI Crew</b> · Sahiwal, Pakistan
 </p>
@@ -35,7 +36,7 @@
 
 | 🏆 Kaggle | 🔬 Research | 🚀 Hackathons | 🎓 Teaching |
 |---|---|---|---|
-| **3× Grandmaster** (Notebooks, Datasets, Discussions)<br>**1st place** in a Kaggle competition<br>4 silver medals | **7 preprints** in 2026<br>4 manuscripts in review or revision<br>LoRA, evaluation, healthcare AI | **7 wins and finalist spots** from 50+ hackathons<br>2× first place<br>Judge and organizer | **2,000+** professionals trained (PEC)<br>**Top 0.1%** Topmate mentor<br>Stanford Code in Place section leader |
+| **3× Grandmaster** (Notebooks, Datasets, Discussions)<br>Pakistan's youngest and first, **#1 global rank**<br>**1st place** in a Kaggle competition<br>4 silver medals | **7 preprints** in 2026<br>4 manuscripts in review or revision<br>LoRA, evaluation, healthcare AI | **7 wins and finalist spots** from 50+ hackathons<br>2× first place<br>Judge and organizer | **2,000+** professionals trained (PEC)<br>**Top 0.1%** Topmate mentor<br>Stanford Code in Place section leader |
 
 ## Right now
 
