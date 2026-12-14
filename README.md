@@ -1,184 +1,175 @@
 <p align="center">
   <img width="100%"
-    src="https://capsule-render.vercel.app/api?type=rect&height=120&text=Muhammad%20Ibrahim%20Qasmi&fontSize=44&fontColor=ffffff&color=0:0b1220,100:0ea5e9"
-    alt="Muhammad Ibrahim Qasmi">
+    src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:020617,50:0c4a6e,100:22d3ee&text=Grandmaster.%20Researcher.%20Builder.&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Sahiwal%20to%20Times%20Square,%20one%20notebook%20at%20a%20time&descSize=16&descAlignY=60&animation=fadeIn"
+    alt="Grandmaster. Researcher. Builder.">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=3%C3%97+Kaggle+Grandmaster;Data+Scientist+%26+AI+Engineer;Researcher+%E2%80%A2+LLM+adaptation+%26+reliable+evaluation;Hackathon+winner+%E2%80%A2+Mentor+%E2%80%A2+Judge"
-       alt="subtitle typing">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=22D3EE&center=true&vCenter=true&width=760&lines=Pakistan's+youngest+3x+Kaggle+Grandmaster;%231+Global+rank+on+Kaggle;7x+international+hackathon+winner;Studying+why+language+models+forget"
+       alt="typing intro">
 </p>
 
 <p align="center">
-  At 19, I became Pakistan's youngest and first-ever <b>3× Kaggle Grandmaster</b> (Notebooks, Discussions, Datasets) and reached the <b>#1 global rank</b>.<br>
-  I build machine learning systems that work, and I study how language models adapt, what they keep and where they fail.<br>
-  Data Scientist at <b>Blue Whale Studios</b> · BS IT at <b>BZU Multan</b> · Founder of <b>BTAJI Crew</b> · Sahiwal, Pakistan
+  At 19, I became Pakistan's youngest and first-ever <b>3x Kaggle Grandmaster</b> (Notebooks, Discussions, Datasets) and reached <b>#1 Global rank</b>.<br>
+  I take models from a messy notebook to something people actually use, and I push language models until they break, so I can understand why.
 </p>
 
 <p align="center">
-  <a href="https://ibrahimqasmi.com"><img src="https://img.shields.io/badge/Website-ibrahimqasmi.com-0ea5e9?logo=googlechrome&logoColor=white"></a>
-  <a href="https://research.ibrahimqasmi.com"><img src="https://img.shields.io/badge/Research-portfolio-111827?logo=readthedocs&logoColor=white"></a>
-  <a href="https://scholar.google.com/citations?user=vo4psiEAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?logo=googlescholar&logoColor=white"></a>
-  <a href="https://orcid.org/0009-0006-5392-0873"><img src="https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white"></a>
-  <a href="https://www.kaggle.com/ibrahimqasimi"><img src="https://img.shields.io/badge/Kaggle-3%C3%97%20Grandmaster-20BEFF?logo=kaggle&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/ibrahimqasmi313/"><img src="https://img.shields.io/badge/LinkedIn-ibrahimqasmi313-0A66C2?logo=linkedin&logoColor=white"></a>
-  <a href="https://medium.com/@ibrahim313"><img src="https://img.shields.io/badge/Medium-@ibrahim313-000000?logo=medium&logoColor=white"></a>
-  <a href="https://devpost.com/oppoibrahim23"><img src="https://img.shields.io/badge/Devpost-hackathons-003E54?logo=devpost&logoColor=white"></a>
-  <a href="https://topmate.io/ibrahim_qasmi"><img src="https://img.shields.io/badge/Topmate-Top%200.1%25%20mentor-E44332"></a>
+  <b>Exploring PhD positions for Fall 2027</b> · open to research collaborations
+</p>
+
+<p align="center">
+  <a href="https://ibrahimqasmi.com"><img src="https://img.shields.io/badge/Website-ibrahimqasmi.com-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://research.ibrahimqasmi.com"><img src="https://img.shields.io/badge/Research-portfolio-111827?style=flat-square&logo=readthedocs&logoColor=white"></a>
+  <a href="https://scholar.google.com/citations?user=vo4psiEAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white"></a>
+  <a href="https://orcid.org/0009-0006-5392-0873"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white"></a>
+  <a href="https://www.kaggle.com/ibrahimqasimi"><img src="https://img.shields.io/badge/Kaggle-3x%20Grandmaster-20BEFF?style=flat-square&logo=kaggle&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/ibrahimqasmi313/"><img src="https://img.shields.io/badge/LinkedIn-ibrahimqasmi313-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://linktr.ee/ibrahim_qasmi"><img src="https://img.shields.io/badge/Linktree-ibrahim__qasmi-43E55E?style=flat-square&logo=linktree&logoColor=black"></a>
+  <a href="https://medium.com/@ibrahim313"><img src="https://img.shields.io/badge/Medium-@ibrahim313-000000?style=flat-square&logo=medium&logoColor=white"></a>
+  <a href="https://devpost.com/oppoibrahim23"><img src="https://img.shields.io/badge/Devpost-hackathons-003E54?style=flat-square&logo=devpost&logoColor=white"></a>
+  <a href="https://topmate.io/ibrahim_qasmi"><img src="https://img.shields.io/badge/Topmate-Top%200.1%25%20mentor-E44332?style=flat-square"></a>
 </p>
 
 <p align="center">
   <a href="https://committers.top/pakistan#muhammadibrahim313"><img src="https://user-badge.committers.top/pakistan/muhammadibrahim313.svg" alt="committers.top badge"></a>
-  <img src="https://komarev.com/ghpvc/?username=muhammadibrahim313&label=Profile%20views&color=0ea5e9" alt="profile views">
+  <img src="https://komarev.com/ghpvc/?username=muhammadibrahim313&label=Profile%20views&color=0ea5e9&style=flat-square" alt="profile views">
 </p>
 
 ## At a glance
 
-| 🏆 Kaggle | 🔬 Research | 🚀 Hackathons | 🎓 Teaching |
+| Kaggle | Research | Hackathons | Mentoring |
 |---|---|---|---|
-| **3× Grandmaster** (Notebooks, Datasets, Discussions)<br>Pakistan's youngest and first, **#1 global rank**<br>**1st place** in a Kaggle competition<br>4 silver medals | **7 preprints** in 2026<br>4 manuscripts in review or revision<br>LoRA, evaluation, healthcare AI | **7 wins and finalist spots** from 50+ hackathons<br>2× first place<br>Judge and organizer | **2,000+** professionals trained (PEC)<br>**Top 0.1%** Topmate mentor<br>Stanford Code in Place section leader |
+| 3x Grandmaster, #1 Global<br>1st place win<br>Gold, silver and bronze medals | 7 preprints / 4 manuscripts under review<br>LLM adaptation and medical AI | 7x international winner<br>50+ hackathons<br>Judged and hosted 3+ | Topmate Top 0.1% mentor<br>Featured on Times Square, New York<br>2,000+ professionals trained |
 
-## Right now
+## Times Square, New York
 
-- 💼 **Data Scientist at Blue Whale Studios** (USA, remote): predictive models, A/B tests and BI dashboards on financial data.
-- 🔬 **Research** on efficient language-model adaptation, catastrophic forgetting and reliable evaluation. Exploring **Fall 2027 PhD** opportunities.
-- 🧪 **[BTAJI Crew Research Lab](https://github.com/muhammadibrahim313/btaji-crew-research-lab)**: teaching people how to actually do research, one session at a time.
-- 📦 **[dsbro](https://github.com/muhammadibrahim313/dsbro)**: a data science helper library on [PyPI](https://pypi.org/project/dsbro/).
+<p align="center">
+  <img src="assets/times-square.jpg" width="85%" alt="Muhammad Ibrahim Qasmi on a Times Square billboard as a Topmate Top 0.1% mentor">
+</p>
 
-## Experience
+<p align="center">
+  Topmate picked me as one of its <b>Top 0.1% mentors</b> worldwide and put me on a billboard in Times Square.
+  500+ hours of one-to-one mentoring on Kaggle, data science and careers. <a href="https://topmate.io/ibrahim_qasmi">Book a session</a>.
+</p>
 
-| Role | Where | When |
-|---|---|---|
-| Data Scientist | Blue Whale Studios · USA, remote | 2025 to now |
-| AI/ML Engineer (contract) | reimagine.dev · remote | Jun to Dec 2025 |
-| AI Engineer | Grinda.ai · South Korea, remote | Oct 2024 to Mar 2025 |
-| Health Data Analyst | Eminent Enterprise · Pakistan | 2023 to 2024 |
+## What I do
 
-## Competition results
+**Data Scientist at Blue Whale Studios** (US, remote). I build predictive models on financial data, run A/B tests and turn the results into dashboards the business actually uses to decide things.
 
-| Competition | Result | Links |
-|---|---|---|
-| Social Media Extremism Detection (Kaggle) | 🥇 **1st of 164 teams** · prize winner | [Write-up](https://www.kaggle.com/competitions/social-media-extremism-detection-challenge/writeups/social-media-extremism-detection-1st-place-solut) |
-| The 2026 NeuroGolf Championship (Kaggle) | 🥈 Silver · 26th of 2,963 | [Certificate](https://www.kaggle.com/certification/competitions/ibrahimqasimi/neurogolf-2026) |
-| CSIRO Image2Biomass Prediction (Kaggle) | 🥈 Silver · top 1% of 3,805 | [Certificate](https://www.kaggle.com/certification/competitions/ibrahimqasimi/csiro-biomass) · [Code](https://github.com/muhammadibrahim313/CSIRO-Image2Biomass-33rd-Place-Silver-Kaggle-Comp) |
-| Recod.ai/LUC Scientific Image Forgery Detection (Kaggle) | 🥈 Silver · 65th of 1,564 | [Certificate](https://www.kaggle.com/certification/competitions/ibrahimqasimi/recodai-luc-scientific-image-forgery-detection) · [Code](https://github.com/muhammadibrahim313/scientific-img-forgery-dinov2-65th-place-silver) |
-| The Deep Past Challenge (Kaggle) | 🥈 Silver · 80th of 2,674 | [Competition](https://www.kaggle.com/competitions/deep-past-initiative-machine-translation) · [AkkadNMT-75K](https://github.com/muhammadibrahim313/AkkadNMT-75K-reproducibility-package) |
-| PhysioNet Digitization of ECG Images (Kaggle) | 🥉 Bronze · 137th of 1,424 | [Certificate](https://www.kaggle.com/certification/competitions/ibrahimqasimi/physionet-ecg-image-digitization) |
-| Solafune Precipitation Nowcasting From Space | 💰 **US$1,000 Solafune Award** for a technical write-up · team bronze, 51st | [Discussion](https://community.solafune.com/competitions/f87811b8-1964-4f4b-84b3-6fddd67ec4b1?menu=discussion&topicId=70544ec9-0e55-4bea-8f0c-078e5f49d845) |
-| Predicting Loan Payback (Kaggle Playground) | Top 1% · 20th of 3,700+ | |
-| CVPR 2026 pediatric gait assessment | Solution and preprint | [Code](https://github.com/muhammadibrahim313/cvpr-2026-children-gait-solution) |
+**AI Engineer at Grinda.ai** (South Korea, remote, Oct 2024 to Mar 2025). I built conversational AI pipelines with LangChain and FastAPI, RAG systems and fine-tuned LLMs for on-premises deployment.
 
-All my public Kaggle notebooks are mirrored in [kaggle-workbooks](https://github.com/muhammadibrahim313/kaggle-workbooks).
+**Researcher.** I work on efficient adaptation of language models (LoRA rank, adapter merging, forgetting) and on medical deep learning, where a model has to be explainable before anyone should trust it.
+
+**Founder of [BTAJI Crew](https://btaji-crew.ibrahimqasmi.com/).** A community where I teach research from absolute zero. We start with how to read your first paper, then how to read the code behind it, find a real gap, plan experiments, write the paper and publish it, including how to publish without paying an APC. Every session is free and public in the [Research Lab](https://github.com/muhammadibrahim313/btaji-crew-research-lab). Come join us.
+
+## Competitions
+
+- **1st place, Social Media Extremism Detection (Kaggle).** First of 164 teams with transformer ensembles. [Write-up](https://www.kaggle.com/competitions/social-media-extremism-detection-challenge/writeups/social-media-extremism-detection-1st-place-solut)
+- **Silver, NeuroGolf Championship 2026 (Kaggle).** 26th of 2,963. [Certificate](https://www.kaggle.com/certification/competitions/ibrahimqasimi/neurogolf-2026)
+- **Silver, CSIRO Image2Biomass (Kaggle).** Top 1% of 3,805. [Certificate](https://www.kaggle.com/certification/competitions/ibrahimqasimi/csiro-biomass) · [Code](https://github.com/muhammadibrahim313/CSIRO-Image2Biomass-33rd-Place-Silver-Kaggle-Comp)
+- **Silver, Recod.ai/LUC Scientific Image Forgery Detection (Kaggle).** 65th of 1,564. [Certificate](https://www.kaggle.com/certification/competitions/ibrahimqasimi/recodai-luc-scientific-image-forgery-detection) · [Code](https://github.com/muhammadibrahim313/scientific-img-forgery-dinov2-65th-place-silver)
+- **Silver, Deep Past Challenge (Kaggle).** 80th of 2,674, Akkadian to English translation. [Dataset package](https://github.com/muhammadibrahim313/AkkadNMT-75K-reproducibility-package)
+- **Bronze, PhysioNet ECG Image Digitization (Kaggle).** 137th of 1,424. [Certificate](https://www.kaggle.com/certification/competitions/ibrahimqasimi/physionet-ecg-image-digitization)
+- **US$1,000 Solafune Award, Precipitation Nowcasting From Space.** For a technical write-up on satellite rainfall modelling, plus team bronze. [Write-up](https://community.solafune.com/competitions/f87811b8-1964-4f4b-84b3-6fddd67ec4b1?menu=discussion&topicId=70544ec9-0e55-4bea-8f0c-078e5f49d845)
+- **Top 1%, Predicting Loan Payback (Kaggle Playground).** 20th of 3,700+.
+
+Competitive programming: UC Berkeley CALICO Fall 2024 (Bronze Tier), MIT Winter Informatics 2025 (65th of 500+ teams), Harvard CS50x Puzzle Day (9/9), Meta Hacker Cup 2024 and 2025, Advent of Code 2024.
+
+Every public Kaggle notebook I've written is mirrored in [kaggle-workbooks](https://github.com/muhammadibrahim313/kaggle-workbooks).
 
 ## Hackathons
 
-50+ hackathons entered. These are the placements:
+7x international winner across 50+ hackathons.
 
-| Hackathon | Result | Project |
-|---|---|---|
-| Cursor × Replit Hackathon | 🥇 **1st of 109 teams** (836 people) | [PeriodCare](https://github.com/muhammadibrahim313/PeriodCare) · [Demo](https://period-care.netlify.app/) |
-| ULEFUSA Generative AI Training Hackathon | 🥇 **1st place** (100+ people) | [Dr. Well](https://github.com/muhammadibrahim313/dr_well) · [Demo](https://drwell.streamlit.app/) |
-| AIstronauts: Space Agents on a Mission | 🥈 **2nd of 126 teams** (1,056 people) | [Humans to Mars](https://github.com/muhammadibrahim313/Humans-to-Mars) · [Demo](https://marsapp.streamlit.app/) |
-| Women's Health Hackathon | 🥈 2nd place | [PeriodCare](https://github.com/muhammadibrahim313/PeriodCare) |
-| WordSprint Hackathon | 🥈 2nd place | [WP Maintenance Pro](https://github.com/muhammadibrahim313/WP-Maintenance-Pro) |
-| Co-Creating with GPT-5 | ⭐ Most Liked Post across 785 teams (3,736 people) | [Aurora AI](https://github.com/muhammadibrahim313/aurora-ai) |
-| Aria & Allegro Multimodal Hackathon | 🏅 Top 6 of 63 teams | [Pulse & Prism](https://pulse-and-prism.streamlit.app/) |
+- **1st, Cursor x Replit Hackathon.** Out of 109 teams with [PeriodCare](https://github.com/muhammadibrahim313/PeriodCare), a menstrual health platform. [Live](https://period-care.netlify.app/)
+- **1st, ULEFUSA Generative AI Hackathon.** With [Dr. Well](https://github.com/muhammadibrahim313/dr_well), an AI health dashboard. [Live](https://drwell.streamlit.app/)
+- **2nd, AIstronauts: Space Agents on a Mission.** Out of 126 teams with [Humans to Mars](https://github.com/muhammadibrahim313/Humans-to-Mars). [Live](https://marsapp.streamlit.app/)
+- **2nd, Women's Health Hackathon.** With [PeriodCare](https://github.com/muhammadibrahim313/PeriodCare).
+- **2nd, WordSprint Hackathon.** With [WP Maintenance Pro](https://github.com/muhammadibrahim313/WP-Maintenance-Pro), a WordPress plugin.
+- **Most Liked Post, Co-Creating with GPT-5.** Across 785 teams with [Aurora AI](https://github.com/muhammadibrahim313/aurora-ai).
+- **Top 6 finalist, Aria & Allegro Multimodal Hackathon.** With [Pulse & Prism](https://pulse-and-prism.streamlit.app/).
 
 <details>
 <summary><b>More hackathon builds</b></summary>
+<br>
 
-| Project | Links |
-|---|---|
-| Legal Buddy: LLM + OCR contract review | [Demo](https://legal-buddy-v3-frontend-deployed.vercel.app/) · [Code](https://github.com/muhammadibrahim313/legalbuddy-black-ponds-hack) |
-| GovEase: government info with LLM search | [Demo](https://llamaimpact-32-gjlgkbvyt5hsgjnay5yawz.streamlit.app/) · [Code](https://github.com/muhammadibrahim313/Llama_impact-3.2) |
-| NASA Flood Infrastructure Platform (Space Apps 2025) | [Demo](https://v0-flood-infrastructure-platform.vercel.app) · [Code](https://github.com/muhammadibrahim313/Nasa-Flood-Infrastructure-Platform) |
-| AI Post Creator: multi-agent post generator | [Demo](https://ai-post-creator2-btaji.streamlit.app/) · [Code](https://github.com/muhammadibrahim313/AI-Post-Creator2) |
-| More | [15 Hackathon Projects](https://github.com/muhammadibrahim313/15-Hackathon-projects) |
+- [Legal Buddy](https://github.com/muhammadibrahim313/legalbuddy-black-ponds-hack): LLM + OCR contract review. [Live](https://legal-buddy-v3-frontend-deployed.vercel.app/)
+- [GovEase](https://github.com/muhammadibrahim313/Llama_impact-3.2): government info with LLM search.
+- [NASA Flood Infrastructure Platform](https://github.com/muhammadibrahim313/Nasa-Flood-Infrastructure-Platform): NASA Space Apps 2025. [Live](https://v0-flood-infrastructure-platform.vercel.app)
+- [AI Post Creator](https://github.com/muhammadibrahim313/AI-Post-Creator2): multi-agent post generator.
+- [15 Hackathon Projects](https://github.com/muhammadibrahim313/15-Hackathon-projects): the rest of the pile.
 
 </details>
 
-**Competitive programming:** UC Berkeley CALICO Fall 2024 (Bronze Tier) · MIT Winter Informatics 2025 (65th of 500+ teams) · Harvard CS50x Puzzle Day 2025 (9/9) · Meta Hacker Cup 2024 and 2025 · Advent of Code 2024
+## Hosting, judging and teaching
+
+- **Host, organizer and judge** of three competitions: [OBSCURA](https://www.kaggle.com/competitions/obscura) (satellite AI on Kaggle), [StormCost](https://www.kaggle.com/competitions/storm-cost/overview) (NLP on Kaggle) and the [WebMind Innovation Hackathon](https://webmind-innovation-hackathon.devpost.com/) (256 participants).
+- **Trainer, mentor and judge, PEC / NCEAC-HEC** generative AI cohorts. 2,000+ engineering professionals trained and 330+ hackathon submissions judged.
+- **Section leader, Code in Place** at Stanford University, 2026.
+- **Workshop instructor, iCodeGuru.** Python and AI for 500+ students.
+- **Guest speaker** at UET Lahore and DataSeqo on generative AI, AI agents and learning through Kaggle.
 
 ## Research
 
-I study how language and vision-language models adapt, what they retain and where they fail.
+**Exploring PhD positions for Fall 2027.** My work sits in two places: making language models adapt efficiently without forgetting, and medical deep learning that doctors can actually inspect.
 
-**Preprints (2026, not yet peer reviewed)**
+- [LoRA rank as a plasticity-stability lever: forgetting in sequential fine-tuning of Llama-3.1-8B](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7343678)
+- [Genuine transfer or regularization? LoRA merging across rank and method](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7355022)
+- [Cross-dataset prediction of hyperparameter performance on OpenML-CC18](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7358802)
+- [How robust are ECG image digitizers to image damage?](https://engrxiv.org/preprint/view/8013)
+- [Pose encoding and temporal gait modelling for pediatric EVGS assessment](https://engrxiv.org/preprint/view/7975/version/10268) · [Code](https://github.com/muhammadibrahim313/cvpr-2026-children-gait-solution)
+- [Multi-family explainable AI for diabetic retinopathy](https://www.preprints.org/manuscript/202605.1128) · [Code](https://github.com/muhammadibrahim313/multi-family-xai-diabetic-retinopathy)
+- [Frozen self-supervised features for copy-move forgery in biomedical images](https://www.preprints.org/manuscript/202605.0174)
 
-- [LoRA Rank as a Plasticity-Stability Lever: catastrophic forgetting in sequential fine-tuning of Llama-3.1-8B](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7343678) · SSRN
-- [Genuine Transfer or Regularization? A controlled study of LoRA merging across rank and method](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7355022) · SSRN
-- [Cross-dataset prediction of hyperparameter performance on OpenML-CC18](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7358802) · SSRN
-- [How robust are ECG image digitizers to image damage?](https://engrxiv.org/preprint/view/8013) · engrXiv
-- [Patient-level pose encoding and temporal gait modeling for pediatric EVGS assessment](https://engrxiv.org/preprint/view/7975/version/10268) · engrXiv
-- [A clinically aligned multi-family explainable AI framework for diabetic retinopathy](https://www.preprints.org/manuscript/202605.1128) · Preprints.org · [Code](https://github.com/muhammadibrahim313/multi-family-xai-diabetic-retinopathy)
-- [Frozen self-supervised features for copy-move forgery localisation in biomedical images](https://www.preprints.org/manuscript/202605.0174) · Preprints.org
+Plus 4 manuscripts under review or in revision.
 
-**Manuscripts:** ABCDE-guided vision-language modeling for explainable skin lesion classification (first author, major revision at *Information*) · BFRB sensor fusion (under review) · DATE extremism detection (under review) · County-level crop yield prediction (in revision)
+Research code: [CPM-Bench](https://github.com/muhammadibrahim313/cpm-bench) · [Neural Hydrology Explorer](https://github.com/muhammadibrahim313/neural-hydrology-explorer) · [AkkadNMT-75K](https://github.com/muhammadibrahim313/AkkadNMT-75K-reproducibility-package) · [Steering an LLM at inference time](https://github.com/muhammadibrahim313/Steering-an-LLM-at-inference-time). Everything else is on my [research portfolio](https://research.ibrahimqasmi.com).
 
-**Research software:** [CPM-Bench](https://github.com/muhammadibrahim313/cpm-bench) · [Neural Hydrology Explorer](https://github.com/muhammadibrahim313/neural-hydrology-explorer) · [AkkadNMT-75K](https://github.com/muhammadibrahim313/AkkadNMT-75K-reproducibility-package) ([Zenodo](https://zenodo.org/records/22170624)) · [Steering an LLM at inference time](https://github.com/muhammadibrahim313/Steering-an-LLM-at-inference-time)
-
-Full list on my [research portfolio](https://research.ibrahimqasmi.com).
-
-## Community, teaching and judging
-
-| Role | Where | Scale |
-|---|---|---|
-| Founder and lead | [BTAJI Crew](https://btaji-crew.ibrahimqasmi.com/) | Six public research sessions in 2026 |
-| Co-host and judge | [StormCost Kaggle competition](https://www.kaggle.com/competitions/storm-cost/overview) | NLP competition, 2026 |
-| Section leader | Code in Place, Stanford University | 2026 |
-| Trainer, mentor and judge | PEC / NCEAC-HEC generative AI cohort | 2,000+ professionals, 330+ hackathon submissions judged |
-| Lead organizer and judge | [WebMind Innovation Hackathon](https://webmind-innovation-hackathon.devpost.com/) | 256 participants, four tracks |
-| Top 0.1% mentor | [Topmate](https://topmate.io/ibrahim_qasmi) | 500+ hours, featured on Times Square |
-| Workshop instructor | iCodeGuru | 500+ students |
-| Guest speaker | UET Lahore, DataSeqo | Generative AI, AI agents, learning through Kaggle |
-| Data science volunteer | DataKind Financial Inclusion DataKit | 2025 |
-
-## Featured projects
+## Things I've built
 
 | Project | What it does | Links |
 |---|---|---|
-| **Nano Banana Studio** | AI marketing asset creator with real-time brand enhancement | [Demo](https://nano-banana-appuct-marketing.streamlit.app/) · [Code](https://github.com/muhammadibrahim313/Nano-Banana-Product-Marketing) |
-| **Neural Hydrology Explorer** | LSTM vs Transformer rainfall-runoff models on six CAMELS-US river basins | [Demo](https://neural-hydrology-explorer.streamlit.app/) · [Code](https://github.com/muhammadibrahim313/neural-hydrology-explorer) |
-| **CPM-Bench** | Multilingual token-efficiency benchmark: 3,000 prompts, 40 task types, 20 languages | [Code](https://github.com/muhammadibrahim313/cpm-bench) |
+| **Nano Banana Studio** | AI marketing asset creator with real-time brand enhancement | [Live](https://nano-banana-appuct-marketing.streamlit.app/) · [Code](https://github.com/muhammadibrahim313/Nano-Banana-Product-Marketing) |
+| **Neural Hydrology Explorer** | LSTM vs Transformer rainfall-runoff models on six US river basins | [Live](https://neural-hydrology-explorer.streamlit.app/) · [Code](https://github.com/muhammadibrahim313/neural-hydrology-explorer) |
+| **CPM-Bench** | How many tokens does meaning cost? 3,000 prompts across 20 languages | [Code](https://github.com/muhammadibrahim313/cpm-bench) |
 | **dsbro** | Your data science bro, one import away | [PyPI](https://pypi.org/project/dsbro/) · [Code](https://github.com/muhammadibrahim313/dsbro) |
 | **k8s Kaggle kernel clone** | Self-hosted Jupyter platform: one notebook, one Kubernetes pod | [Code](https://github.com/muhammadibrahim313/k8s-kaggle-kernel-clone) |
-| **Kaggle Competitions MCP** | MCP server for working with Kaggle competitions | [Code](https://github.com/muhammadibrahim313/Kaggle-Competitions-mcp) |
-| **DataVue** | AI data science workspace for EDA, visualization and cleaning | [Demo](https://data-vue.streamlit.app/) · [Code](https://github.com/muhammadibrahim313/DataVue) |
-| **EduNexus 2.0** | AI learning platform for students | [Demo](https://edunexus-2.streamlit.app/) · [Code](https://github.com/muhammadibrahim313/EDUNEXUS-2.0) |
+| **Kaggle Competitions MCP** | Work with Kaggle competitions straight from your editor | [Code](https://github.com/muhammadibrahim313/Kaggle-Competitions-mcp) |
+| **DataVue** | AI workspace for EDA, visualization and cleaning | [Live](https://data-vue.streamlit.app/) · [Code](https://github.com/muhammadibrahim313/DataVue) |
+| **EduNexus 2.0** | AI learning platform for students | [Live](https://edunexus-2.streamlit.app/) · [Code](https://github.com/muhammadibrahim313/EDUNEXUS-2.0) |
 
 ## Learn with me
 
-| Resource | For |
-|---|---|
-| [GRIT](https://github.com/muhammadibrahim313/GRIT) | Zero to job-ready data science path |
-| [ML interview questions](https://github.com/muhammadibrahim313/ml-interview-questions-challenge) | 150 multiple-choice ML and DS questions |
-| [90-day DSA + data science roadmap](https://github.com/muhammadibrahim313/90-day-dsa-datascience-roadmap) | A daily plan |
-| [LLM foundations (Stanford series)](https://github.com/muhammadibrahim313/llm-foundations-stanford-series) | Weekly roadmap and practice |
-| [Docker for data scientists](https://github.com/muhammadibrahim313/docker-for-data-scientists) | The Docker you actually need |
-| [Python bootcamp (iCodeGuru)](https://github.com/muhammadibrahim313/Python-for-beginners-bootcamp-iCodeGuru) | 4-week Python for beginners |
+- [GRIT](https://github.com/muhammadibrahim313/GRIT): zero to job-ready in data science.
+- [ML interview questions](https://github.com/muhammadibrahim313/ml-interview-questions-challenge): 150 multiple-choice ML and DS questions.
+- [90-day DSA + data science roadmap](https://github.com/muhammadibrahim313/90-day-dsa-datascience-roadmap): one plan, one day at a time.
+- [LLM foundations](https://github.com/muhammadibrahim313/llm-foundations-stanford-series): a weekly path through the Stanford series.
+- [Docker for data scientists](https://github.com/muhammadibrahim313/docker-for-data-scientists): only the Docker you actually need.
+- [Python bootcamp](https://github.com/muhammadibrahim313/Python-for-beginners-bootcamp-iCodeGuru): 4 weeks of Python for beginners.
 
-I also write on [Medium](https://medium.com/@ibrahim313) about Kaggle, deploying models and NLP.
+I also write on [Medium](https://medium.com/@ibrahim313) about Kaggle, shipping models and NLP.
 
 ## Tech stack
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white">
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black">
-  <img src="https://img.shields.io/badge/LoRA%20%2F%20PEFT-6D28D9">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white">
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white">
-  <img src="https://img.shields.io/badge/XGBoost-337AB7">
-  <img src="https://img.shields.io/badge/LightGBM-4B8BBE">
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white">
-  <img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white">
-  <img src="https://img.shields.io/badge/SQL-316192?logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white">
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white">
-  <img src="https://img.shields.io/badge/LaTeX-008080?logo=latex&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white">
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black">
+  <img src="https://img.shields.io/badge/LoRA%20%2F%20PEFT-6D28D9?style=flat-square">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
+  <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square">
+  <img src="https://img.shields.io/badge/LightGBM-4B8BBE?style=flat-square">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+  <img src="https://img.shields.io/badge/SQL-316192?style=flat-square&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white">
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white">
 </p>
 
 ## Activity
@@ -191,9 +182,9 @@ I also write on [Medium](https://medium.com/@ibrahim313) about Kaggle, deploying
   <img src="https://raw.githubusercontent.com/muhammadibrahim313/muhammadibrahim313/output/snake.svg" alt="contribution snake">
 </p>
 
-## Get in touch
+## Let's talk
 
-Open to research collaborations on language-model adaptation, reliable evaluation, multilingual NLP and healthcare AI.
-Email ibrahimqasmi00@gmail.com, connect on [LinkedIn](https://www.linkedin.com/in/ibrahimqasmi313/), or book a mentoring call on [Topmate](https://topmate.io/ibrahim_qasmi).
+Research collaborations, PhD conversations, Kaggle teams or a mentoring call, I'm up for all of it.
+Email me at ibrahimqasmi00@gmail.com, find everything on [Linktree](https://linktr.ee/ibrahim_qasmi), connect on [LinkedIn](https://www.linkedin.com/in/ibrahimqasmi313/) or book a call on [Topmate](https://topmate.io/ibrahim_qasmi).
 
-<p align="center"><i>Building useful AI. Helping learners grow. Shipping daily.</i></p>
+<p align="center"><sub>Shipping something every day.</sub></p>
