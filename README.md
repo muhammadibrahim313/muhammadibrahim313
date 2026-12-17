@@ -5,13 +5,13 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=22D3EE&center=true&vCenter=true&width=760&lines=Pakistan's+youngest+3x+Kaggle+Grandmaster;%231+Global+rank+on+Kaggle;7x+international+hackathon+winner;Studying+why+language+models+forget"
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=22D3EE&center=true&vCenter=true&width=760&lines=3x+Kaggle+Grandmaster,+%231+Global;Deep+learning+and+medical+AI+research;Hackathons+and+mentoring"
        alt="typing intro">
 </p>
 
 <p align="center">
-  At 19, I became Pakistan's youngest and first-ever <b>3x Kaggle Grandmaster</b> (Notebooks, Discussions, Datasets) and reached <b>#1 Global rank</b>.<br>
-  I take models from a messy notebook to something people actually use, and I push language models until they break, so I can understand why.
+  At 19, I became Pakistan's youngest and first-ever <a href="https://www.kaggle.com/ibrahimqasimi"><b>3x Kaggle Grandmaster</b></a> (Notebooks, Discussions, Datasets) and reached <b>#1 Global rank</b>.<br>
+  I compete on Kaggle, do research in deep learning, medical image analysis and language models, build things at hackathons, and mentor people who want to get into AI.
 </p>
 
 <p align="center">
@@ -38,9 +38,9 @@
 
 ## At a glance
 
-| Kaggle | Research | Hackathons | Mentoring |
+| [Kaggle](https://www.kaggle.com/ibrahimqasimi) | Research | Hackathons | Mentoring |
 |---|---|---|---|
-| 3x Grandmaster, #1 Global<br>1st place win<br>Gold, silver and bronze medals | 7 preprints / 4 manuscripts under review<br>LLM adaptation and medical AI | 7x international winner<br>50+ hackathons<br>Judged and hosted 3+ | Topmate Top 0.1% mentor<br>Featured on Times Square, New York<br>2,000+ professionals trained |
+| 3x Grandmaster, #1 Global<br>1st place win<br>Gold, silver and bronze medals | 7 preprints / 4 manuscripts under review<br>Deep learning, medical image analysis, LLMs | 7x international winner<br>50+ hackathons<br>Judged and hosted 3+ | Topmate Top 0.1% mentor<br>Featured on Times Square, New York<br>2,000+ professionals trained |
 
 ## Times Square, New York
 
@@ -55,11 +55,11 @@
 
 ## What I do
 
-**Data Scientist at Blue Whale Studios** (US, remote). I build predictive models on financial data, run A/B tests and turn the results into dashboards the business actually uses to decide things.
+**Data Scientist at Blue Whale Studios** (US, remote). I build predictive models on financial data, run A/B tests and make dashboards that the team uses for decisions.
 
 **AI Engineer at Grinda.ai** (South Korea, remote, Oct 2024 to Mar 2025). I built conversational AI pipelines with LangChain and FastAPI, RAG systems and fine-tuned LLMs for on-premises deployment.
 
-**Researcher.** I work on efficient adaptation of language models (LoRA rank, adapter merging, forgetting) and on medical deep learning, where a model has to be explainable before anyone should trust it.
+**Researcher.** Deep learning for medical image analysis (retinal images, ECGs, gait, biomedical images), efficient fine-tuning of language models (LoRA, adapter merging, forgetting) and applied ML on real-world data like rainfall and satellite imagery.
 
 **Founder of [BTAJI Crew](https://btaji-crew.ibrahimqasmi.com/).** A community where I teach research from absolute zero. We start with how to read your first paper, then how to read the code behind it, find a real gap, plan experiments, write the paper and publish it, including how to publish without paying an APC. Every session is free and public in the [Research Lab](https://github.com/muhammadibrahim313/btaji-crew-research-lab). Come join us.
 
@@ -112,7 +112,9 @@ Every public Kaggle notebook I've written is mirrored in [kaggle-workbooks](http
 
 ## Research
 
-**Exploring PhD positions for Fall 2027.** My work sits in two places: making language models adapt efficiently without forgetting, and medical deep learning that doctors can actually inspect.
+**Exploring PhD positions for Fall 2027. Open to research collaborations.**
+
+My research is in deep learning, mostly medical image analysis and explainable AI for healthcare, plus efficient fine-tuning of language models and applied ML on real-world data.
 
 - [LoRA rank as a plasticity-stability lever: forgetting in sequential fine-tuning of Llama-3.1-8B](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7343678)
 - [Genuine transfer or regularization? LoRA merging across rank and method](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7355022)
@@ -185,6 +187,6 @@ I also write on [Medium](https://medium.com/@ibrahim313) about Kaggle, shipping 
 ## Let's talk
 
 Research collaborations, PhD conversations, Kaggle teams or a mentoring call, I'm up for all of it.
-Email me at ibrahimqasmi00@gmail.com, find everything on [Linktree](https://linktr.ee/ibrahim_qasmi), connect on [LinkedIn](https://www.linkedin.com/in/ibrahimqasmi313/) or book a call on [Topmate](https://topmate.io/ibrahim_qasmi).
+Email me at ibrahimqasmi00@gmail.com, find everything on [Linktree](https://linktr.ee/ibrahim_qasmi), follow my work on [Kaggle](https://www.kaggle.com/ibrahimqasimi), connect on [LinkedIn](https://www.linkedin.com/in/ibrahimqasmi313/) or book a call on [Topmate](https://topmate.io/ibrahim_qasmi).
 
 <p align="center"><sub>Shipping something every day.</sub></p>
