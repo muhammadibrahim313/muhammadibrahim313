@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  At 19, I became Pakistan's youngest and first-ever <a href="https://www.kaggle.com/ibrahimqasimi"><b>3x Kaggle Grandmaster</b></a> (Notebooks, Discussions, Datasets) and reached <b>#1 Global rank</b>.<br>
+  At 19, I became Pakistan's youngest and first-ever <a href="https://kaggle.ibrahimqasmi.com/ibrahimqasimi"><b>3x Kaggle Grandmaster</b></a> (Notebooks, Discussions, Datasets) and reached <b>#1 Global rank</b>.<br>
   I compete on Kaggle, do research in deep learning, medical image analysis and language models, build things at hackathons, and mentor people who want to get into AI.
 </p>
 
@@ -23,7 +23,7 @@
   <a href="https://research.ibrahimqasmi.com"><img src="https://img.shields.io/badge/Research-portfolio-111827?style=flat-square&logo=readthedocs&logoColor=white"></a>
   <a href="https://scholar.google.com/citations?user=vo4psiEAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white"></a>
   <a href="https://orcid.org/0009-0006-5392-0873"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white"></a>
-  <a href="https://www.kaggle.com/ibrahimqasimi"><img src="https://img.shields.io/badge/Kaggle-3x%20Grandmaster-20BEFF?style=flat-square&logo=kaggle&logoColor=white"></a>
+  <a href="https://kaggle.ibrahimqasmi.com/ibrahimqasimi"><img src="https://img.shields.io/badge/Kaggle-3x%20Grandmaster-20BEFF?style=flat-square&logo=kaggle&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/ibrahimqasmi313/"><img src="https://img.shields.io/badge/LinkedIn-ibrahimqasmi313-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://linktr.ee/ibrahim_qasmi"><img src="https://img.shields.io/badge/Linktree-ibrahim__qasmi-43E55E?style=flat-square&logo=linktree&logoColor=black"></a>
   <a href="https://medium.com/@ibrahim313"><img src="https://img.shields.io/badge/Medium-@ibrahim313-000000?style=flat-square&logo=medium&logoColor=white"></a>
@@ -38,7 +38,7 @@
 
 ## At a glance
 
-| [Kaggle](https://www.kaggle.com/ibrahimqasimi) | Research | Hackathons | Mentoring |
+| [Kaggle](https://kaggle.ibrahimqasmi.com/ibrahimqasimi) | Research | Hackathons | Mentoring |
 |---|---|---|---|
 | 3x Grandmaster, #1 Global<br>1st place win<br>Gold, silver and bronze medals | 7 preprints / 4 manuscripts under review<br>Deep learning, medical image analysis, LLMs | 7x international winner<br>50+ hackathons<br>Judged and hosted 3+ | Topmate Top 0.1% mentor<br>Featured on Times Square, New York<br>2,000+ professionals trained |
 
@@ -83,12 +83,12 @@ Every public Kaggle notebook I've written is mirrored in [kaggle-workbooks](http
 7x international winner across 50+ hackathons.
 
 - **1st, Cursor x Replit Hackathon.** Out of 109 teams with [PeriodCare](https://github.com/muhammadibrahim313/PeriodCare), a menstrual health platform. [Live](https://period-care.netlify.app/)
-- **1st, ULEFUSA Generative AI Hackathon.** With [Dr. Well](https://github.com/muhammadibrahim313/dr_well), an AI health dashboard. [Live](https://drwell.streamlit.app/)
-- **2nd, AIstronauts: Space Agents on a Mission.** Out of 126 teams with [Humans to Mars](https://github.com/muhammadibrahim313/Humans-to-Mars). [Live](https://marsapp.streamlit.app/)
+- **1st, ULEFUSA Generative AI Hackathon.** With [Dr. Well](https://github.com/muhammadibrahim313/dr_well), an AI health dashboard. [Live](https://dr-well.streamlit.app/)
+- **2nd, AIstronauts: Space Agents on a Mission.** Out of 126 teams with [Humans to Mars](https://github.com/muhammadibrahim313/Humans-to-Mars). [Live](https://humans-to-mars.streamlit.app/)
 - **2nd, Women's Health Hackathon.** With [PeriodCare](https://github.com/muhammadibrahim313/PeriodCare).
 - **2nd, WordSprint Hackathon.** With [WP Maintenance Pro](https://github.com/muhammadibrahim313/WP-Maintenance-Pro), a WordPress plugin.
 - **Most Liked Post, Co-Creating with GPT-5.** Across 785 teams with [Aurora AI](https://github.com/muhammadibrahim313/aurora-ai).
-- **Top 6 finalist, Aria & Allegro Multimodal Hackathon.** With [Pulse & Prism](https://pulse-and-prism.streamlit.app/).
+- **Top 6 finalist, Aria & Allegro Multimodal Hackathon.** With [Pulse & Prism](https://aria-and-allegro-hack.streamlit.app/).
 
 <details>
 <summary><b>More hackathon builds</b></summary>
@@ -108,7 +108,7 @@ Every public Kaggle notebook I've written is mirrored in [kaggle-workbooks](http
 - **Trainer, mentor and judge, PEC / NCEAC-HEC** generative AI cohorts. 2,000+ engineering professionals trained and 330+ hackathon submissions judged.
 - **Section leader, Code in Place** at Stanford University, 2026.
 - **Workshop instructor, iCodeGuru.** Python and AI for 500+ students.
-- **Guest speaker** at UET Lahore and DataSeqo on generative AI, AI agents and learning through Kaggle.
+- **Guest speaker** at UET Lahore and Data Seekho on generative AI, AI agents and learning through Kaggle.
 
 ## Research
 
@@ -187,6 +187,6 @@ I also write on [Medium](https://medium.com/@ibrahim313) about Kaggle, shipping 
 ## Let's talk
 
 Research collaborations, PhD conversations, Kaggle teams or a mentoring call, I'm up for all of it.
-Email me at ibrahimqasmi00@gmail.com, find everything on [Linktree](https://linktr.ee/ibrahim_qasmi), follow my work on [Kaggle](https://www.kaggle.com/ibrahimqasimi), connect on [LinkedIn](https://www.linkedin.com/in/ibrahimqasmi313/) or book a call on [Topmate](https://topmate.io/ibrahim_qasmi).
+Email me at ibrahimqasmi00@gmail.com, find everything on [Linktree](https://linktr.ee/ibrahim_qasmi), follow my work on [Kaggle](https://kaggle.ibrahimqasmi.com/ibrahimqasimi), connect on [LinkedIn](https://www.linkedin.com/in/ibrahimqasmi313/) or book a call on [Topmate](https://topmate.io/ibrahim_qasmi).
 
 <p align="center"><sub>Shipping something every day.</sub></p>
