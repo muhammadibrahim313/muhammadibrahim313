@@ -101,6 +101,9 @@ Certificates, photos and 32 of the hackathons, one by one: [ibrahimqasmi.com](ht
 - [Legal Buddy](https://github.com/muhammadibrahim313/legalbuddy-black-ponds-hack): LLM + OCR contract review. [Live](https://legal-buddy-v3-frontend-deployed.vercel.app/)
 - [GovEase](https://github.com/muhammadibrahim313/Llama_impact-3.2): government info with LLM search.
 - [NASA Flood Infrastructure Platform](https://github.com/muhammadibrahim313/Nasa-Flood-Infrastructure-Platform): NASA Space Apps 2025. [Live](https://v0-flood-infrastructure-platform.vercel.app)
+- [Clinic Que](https://github.com/muhammadibrahim313/Clinic_Que): join the queue of a free clinic by text message.
+- [VibeArchitect CLI](https://github.com/HassanMehmood413/VibeArchitect-CLI): code from your voice, approved with a gesture.
+- [AutoShip](https://github.com/HassanMehmood413/AutoShip): products from Amazon to eBay in one click. [Live](https://auto-ship-frontend.vercel.app/)
 - [TechFlow AI](https://github.com/muhammadibrahim313/Tech-Flow-ai): shopping on WhatsApp by voice note.
 - [AI Post Creator](https://github.com/muhammadibrahim313/AI-Post-Creator2): multi-agent post generator.
 - [15 Hackathon Projects](https://github.com/muhammadibrahim313/15-Hackathon-projects): the rest of the pile.
