@@ -87,7 +87,7 @@
 - **Silver, Recod.ai/LUC Scientific Image Forgery Detection (Kaggle).** 65th of 1,564. [Certificate](https://www.kaggle.com/certification/competitions/ibrahimqasimi/recodai-luc-scientific-image-forgery-detection) · [Code](https://github.com/muhammadibrahim313/scientific-img-forgery-dinov2-65th-place-silver)
 - **Silver, Deep Past Challenge (Kaggle).** 79th of 2,674, Akkadian to English translation. [Dataset package](https://github.com/muhammadibrahim313/AkkadNMT-75K-reproducibility-package)
 - **Bronze, PhysioNet ECG Image Digitization (Kaggle).** 141st of 1,428. [Certificate](https://www.kaggle.com/certification/competitions/ibrahimqasimi/physionet-ecg-image-digitization)
-- **4th in the final evaluation, AI for Children Challenge (CVPR 2026 workshop).** Scoring how a child walks from video poses; 7 teams sent their code. [Results](https://www.kaggle.com/competitions/cvpr-2026-the-first-ai-children-challenge/overview) · [Code](https://github.com/muhammadibrahim313/cvpr-2026-children-gait-solution)
+- **2nd in gait scoring and 4th overall, AI for Children Challenge (CVPR 2026 workshop).** Scoring how a child walks from video poses, in the final evaluation of 7 teams. [The organisers' paper](https://arxiv.org/abs/2608.00356) · [My report](https://engrxiv.org/preprint/view/7975/version/10268) · [Code](https://github.com/muhammadibrahim313/cvpr-2026-children-gait-solution)
 - **US$1,000 Solafune Award, Precipitation Nowcasting From Space.** For a technical write-up on satellite rainfall modelling, plus team bronze. [Write-up](https://community.solafune.com/competitions/f87811b8-1964-4f4b-84b3-6fddd67ec4b1?menu=discussion&topicId=70544ec9-0e55-4bea-8f0c-078e5f49d845)
 - **Top 1%, Predicting Loan Payback (Kaggle Playground).** 20th of 3,700+.
 
