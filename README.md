@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  At 19, I became Pakistan's youngest and first-ever <a href="https://kaggle.ibrahimqasmi.com/ibrahimqasimi"><b>3x Kaggle Grandmaster</b></a> (Notebooks, Discussions, Datasets) and reached <b>#1 Global rank</b>.<br>
+  At 19, I became Pakistan's youngest and first-ever <a href="https://kaggle.ibrahimqasmi.com/ibrahimqasimi"><b>3x Kaggle Grandmaster</b></a> (Notebooks, Discussions, Datasets) and in June 2026 my datasets ranked <b>#1 in the world</b>.<br>
   I compete on Kaggle, do research in deep learning, medical image analysis and language models, build things at hackathons, and mentor people who want to get into AI.
 </p>
 
