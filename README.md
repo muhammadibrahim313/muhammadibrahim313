@@ -94,7 +94,7 @@ Every public Kaggle notebook I've written is mirrored in [kaggle-workbooks](http
 - **LLM x Law Hackathon @ Stanford #5.** VC Track with [Legal Buddy](https://github.com/muhammadibrahim313/legalbuddy-black-ponds-hack), one of us at Stanford and the rest online. [Event](https://law.stanford.edu/event/llm-x-law-hackathon-stanford-5/)
 - **Agentic Startup RAG-a-thon, Palo Alto.** Legal Buddy again, one month later.
 
-Certificates, photos and 33 of the hackathons, one by one: [ibrahimqasmi.com](https://ibrahimqasmi.com/#hackathons)
+Certificates, photos and 34 of the hackathons, one by one: [ibrahimqasmi.com](https://ibrahimqasmi.com/#hackathons)
 
 <details>
 <summary><b>More hackathon builds</b></summary>
