@@ -90,9 +90,10 @@ Every public Kaggle notebook I've written is mirrored in [kaggle-workbooks](http
 - **Most Liked Post, Co-Creating with GPT-5.** Across 785 teams with [Aurora AI](https://github.com/muhammadibrahim313/aurora-ai).
 - **Top 6 finalist, Aria & Allegro Multimodal Hackathon.** With [Pulse & Prism](https://aria-and-allegro-hack.streamlit.app/).
 - **Finalist, Daira 2025 (on site).** Google Developer Hackathon at FAST University, with [Global Buyer Scout](https://github.com/muhammadibrahim313/Global_Buyer_Scout).
-- **Agentic Startup RAG-a-thon, Palo Alto.** Team entry with [Legal Buddy](https://github.com/muhammadibrahim313/legalbuddy-black-ponds-hack), pitched there by our teammate.
+- **LLM x Law Hackathon @ Stanford #5.** VC Track with [Legal Buddy](https://github.com/muhammadibrahim313/legalbuddy-black-ponds-hack), one of us at Stanford and the rest online. [Event](https://law.stanford.edu/event/llm-x-law-hackathon-stanford-5/)
+- **Agentic Startup RAG-a-thon, Palo Alto.** Legal Buddy again, one month later.
 
-Certificates, photos and 32 of the hackathons, one by one: [ibrahimqasmi.com](https://ibrahimqasmi.com/#hackathons)
+Certificates, photos and 33 of the hackathons, one by one: [ibrahimqasmi.com](https://ibrahimqasmi.com/#hackathons)
 
 <details>
 <summary><b>More hackathon builds</b></summary>
