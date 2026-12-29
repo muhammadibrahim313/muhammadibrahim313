@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=22D3EE&center=true&vCenter=true&width=760&lines=3x+Kaggle+Grandmaster,+%231+Global;Deep+learning+and+medical+AI+research;Hackathons+and+mentoring"
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=22D3EE&center=true&vCenter=true&width=760&lines=3x+Kaggle+Grandmaster,+%231+in+Datasets;Deep+learning+and+medical+AI+research;Hackathons+and+mentoring"
        alt="typing intro">
 </p>
 
