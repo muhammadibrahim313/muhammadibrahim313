@@ -145,7 +145,7 @@ Research code: [CPM-Bench](https://github.com/muhammadibrahim313/cpm-bench) · [
 | **k8s Kaggle kernel clone** | Self-hosted Jupyter platform: one notebook, one Kubernetes pod | [Code](https://github.com/muhammadibrahim313/k8s-kaggle-kernel-clone) |
 | **Kaggle Competitions MCP** | Work with Kaggle competitions straight from your editor | [Code](https://github.com/muhammadibrahim313/Kaggle-Competitions-mcp) |
 | **DataVue** | AI workspace for EDA, visualization and cleaning | [Live](https://data-vue.streamlit.app/) · [Code](https://github.com/muhammadibrahim313/DataVue) |
-| **EduNexus 2.0** | AI learning platform for students | [Live](https://edunexus-2.streamlit.app/) · [Code](https://github.com/muhammadibrahim313/EDUNEXUS-2.0) |
+| **EduNexus** | AI learning platform for students | [Live](https://edunexus-2.streamlit.app/) · [Code](https://github.com/muhammadibrahim313/EDUNEXUS-2.0) |
 
 ## Learn with me
 
