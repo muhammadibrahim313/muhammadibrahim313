@@ -40,7 +40,7 @@
 
 | [Kaggle](https://kaggle.ibrahimqasmi.com/ibrahimqasimi) | Research | Hackathons | Mentoring |
 |---|---|---|---|
-| 3x Grandmaster, #1 Global<br>1st place win<br>Gold, silver and bronze medals | 7 preprints / 4 manuscripts under review<br>Deep learning, medical image analysis, LLMs | 7x international winner<br>50+ hackathons<br>Judged and hosted 3+ | Topmate Top 0.1% mentor<br>Featured on Times Square, New York<br>2,000+ professionals trained |
+| 3x Grandmaster, #1 Global<br>1st place win<br>Gold, silver and bronze medals | Published in Scientific Reports<br>7 preprints / 4 manuscripts under review<br>Deep learning, medical image analysis, LLMs | 7x international winner<br>50+ hackathons<br>Judged and hosted 3+ | Topmate Top 0.1% mentor<br>Featured on Times Square, New York<br>2,000+ professionals trained |
 
 ## Times Square, New York
 
@@ -67,10 +67,10 @@
 
 - **1st place, Social Media Extremism Detection (Kaggle).** First of 164 teams with transformer ensembles. [Write-up](https://www.kaggle.com/competitions/social-media-extremism-detection-challenge/writeups/social-media-extremism-detection-1st-place-solut)
 - **Silver, NeuroGolf Championship 2026 (Kaggle).** 26th of 2,963. [Certificate](https://www.kaggle.com/certification/competitions/ibrahimqasimi/neurogolf-2026)
-- **Silver, CSIRO Image2Biomass (Kaggle).** Top 1% of 3,805. [Certificate](https://www.kaggle.com/certification/competitions/ibrahimqasimi/csiro-biomass) · [Code](https://github.com/muhammadibrahim313/CSIRO-Image2Biomass-33rd-Place-Silver-Kaggle-Comp)
+- **Silver, CSIRO Image2Biomass (Kaggle).** 33rd of 3,802. [Certificate](https://www.kaggle.com/certification/competitions/ibrahimqasimi/csiro-biomass) · [Code](https://github.com/muhammadibrahim313/CSIRO-Image2Biomass-33rd-Place-Silver-Kaggle-Comp)
 - **Silver, Recod.ai/LUC Scientific Image Forgery Detection (Kaggle).** 65th of 1,564. [Certificate](https://www.kaggle.com/certification/competitions/ibrahimqasimi/recodai-luc-scientific-image-forgery-detection) · [Code](https://github.com/muhammadibrahim313/scientific-img-forgery-dinov2-65th-place-silver)
-- **Silver, Deep Past Challenge (Kaggle).** 80th of 2,674, Akkadian to English translation. [Dataset package](https://github.com/muhammadibrahim313/AkkadNMT-75K-reproducibility-package)
-- **Bronze, PhysioNet ECG Image Digitization (Kaggle).** 137th of 1,424. [Certificate](https://www.kaggle.com/certification/competitions/ibrahimqasimi/physionet-ecg-image-digitization)
+- **Silver, Deep Past Challenge (Kaggle).** 79th of 2,674, Akkadian to English translation. [Dataset package](https://github.com/muhammadibrahim313/AkkadNMT-75K-reproducibility-package)
+- **Bronze, PhysioNet ECG Image Digitization (Kaggle).** 141st of 1,428. [Certificate](https://www.kaggle.com/certification/competitions/ibrahimqasimi/physionet-ecg-image-digitization)
 - **US$1,000 Solafune Award, Precipitation Nowcasting From Space.** For a technical write-up on satellite rainfall modelling, plus team bronze. [Write-up](https://community.solafune.com/competitions/f87811b8-1964-4f4b-84b3-6fddd67ec4b1?menu=discussion&topicId=70544ec9-0e55-4bea-8f0c-078e5f49d845)
 - **Top 1%, Predicting Loan Payback (Kaggle Playground).** 20th of 3,700+.
 
@@ -115,6 +115,12 @@ Every public Kaggle notebook I've written is mirrored in [kaggle-workbooks](http
 **Exploring PhD positions for Fall 2027. Open to research collaborations.**
 
 My research is in deep learning, mostly medical image analysis and explainable AI for healthcare, plus efficient fine-tuning of language models and applied ML on real-world data.
+
+**Published**
+
+- [DATE: domain-aware transformer ensembles for reliable extremism detection in social media](https://doi.org/10.1038/s41598-026-80011-4), Scientific Reports, 2026
+
+**Preprints**
 
 - [LoRA rank as a plasticity-stability lever: forgetting in sequential fine-tuning of Llama-3.1-8B](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7343678)
 - [Genuine transfer or regularization? LoRA merging across rank and method](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7355022)
