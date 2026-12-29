@@ -102,6 +102,7 @@ Photos and the full list: [ibrahimqasmi.com](https://ibrahimqasmi.com/#hackathon
 - [Legal Buddy](https://github.com/muhammadibrahim313/legalbuddy-black-ponds-hack): LLM + OCR contract review. [Live](https://legal-buddy-v3-frontend-deployed.vercel.app/)
 - [GovEase](https://github.com/muhammadibrahim313/Llama_impact-3.2): government info with LLM search.
 - [NASA Flood Infrastructure Platform](https://github.com/muhammadibrahim313/Nasa-Flood-Infrastructure-Platform): NASA Space Apps 2025. [Live](https://v0-flood-infrastructure-platform.vercel.app)
+- [TechFlow AI](https://github.com/muhammadibrahim313/Tech-Flow-ai): shopping on WhatsApp by voice note.
 - [AI Post Creator](https://github.com/muhammadibrahim313/AI-Post-Creator2): multi-agent post generator.
 - [15 Hackathon Projects](https://github.com/muhammadibrahim313/15-Hackathon-projects): the rest of the pile.
 
