@@ -71,7 +71,7 @@
 
 ## What I do
 
-**Data Scientist at Blue Whale Studios** (US, remote). I build predictive models on financial data, run A/B tests and make dashboards that the team uses for decisions.
+**Data Scientist at Blu Whale Studios** (US, remote). I build predictive models on financial data, run A/B tests and make dashboards that the team uses for decisions.
 
 **AI Engineer at Grinda.ai** (South Korea, remote, Oct 2024 to Mar 2025). I built conversational AI pipelines with LangChain and FastAPI, RAG systems and fine-tuned LLMs for on-premises deployment.
 
