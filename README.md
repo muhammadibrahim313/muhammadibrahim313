@@ -40,7 +40,23 @@
 
 | [Kaggle](https://kaggle.ibrahimqasmi.com/ibrahimqasimi) | Research | Hackathons | Mentoring |
 |---|---|---|---|
-| 3x Grandmaster, #1 Global<br>1st place win<br>Gold, silver and bronze medals | Published in Scientific Reports<br>7 preprints / 4 manuscripts under review<br>Deep learning, medical image analysis, LLMs | 7x international winner<br>50+ hackathons<br>Judged and hosted 3+ | Topmate Top 0.1% mentor<br>Featured on Times Square, New York<br>2,000+ professionals trained |
+| 3x Grandmaster, #1 in Datasets<br>1st place win<br>Gold, silver and bronze medals | Published in Scientific Reports<br>7 preprints / 4 manuscripts under review<br>Deep learning, medical image analysis, LLMs | 7x international winner<br>50+ hackathons<br>Judged and hosted 3+ | Topmate Top 0.1% mentor<br>Featured on Times Square, New York<br>2,000+ professionals trained |
+
+## My Kaggle journey
+
+<p align="center">
+  <a href="https://kaggle.ibrahimqasmi.com/journey">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
+      <img src="assets/journey-light.svg" width="100%" alt="Datasets Expert on 10 April 2024, 3x Grandmaster on 30 May 2024, first in the world in Datasets on 4 June 2026">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  From 392nd to first in the world. Three Grandmaster titles in 50 days, and two years later number one.<br>
+  <a href="https://kaggle.ibrahimqasmi.com/journey">The whole journey, in the posts I wrote on the way</a>
+</p>
 
 ## Times Square, New York
 
