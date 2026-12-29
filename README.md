@@ -92,7 +92,7 @@ Every public Kaggle notebook I've written is mirrored in [kaggle-workbooks](http
 - **Finalist, Daira 2025 (on site).** Google Developer Hackathon at FAST University, with [Global Buyer Scout](https://github.com/muhammadibrahim313/Global_Buyer_Scout).
 - **Agentic Startup RAG-a-thon, Palo Alto.** Team entry with [Legal Buddy](https://github.com/muhammadibrahim313/legalbuddy-black-ponds-hack), pitched there by our teammate.
 
-Photos and the full list: [ibrahimqasmi.com](https://ibrahimqasmi.com/#hackathons)
+Certificates, photos and 32 of the hackathons, one by one: [ibrahimqasmi.com](https://ibrahimqasmi.com/#hackathons)
 
 <details>
 <summary><b>More hackathon builds</b></summary>
