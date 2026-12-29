@@ -85,7 +85,7 @@ Every public Kaggle notebook I've written is mirrored in [kaggle-workbooks](http
 - **1st, Cursor x Replit Hackathon.** Out of 109 teams with [PeriodCare](https://github.com/muhammadibrahim313/PeriodCare), a menstrual health platform. [Live](https://period-care.netlify.app/)
 - **1st, ULEFUSA Generative AI Hackathon.** With [Dr. Well](https://github.com/muhammadibrahim313/dr_well), an AI health dashboard. [Live](https://dr-well.streamlit.app/)
 - **2nd, AIstronauts: Space Agents on a Mission.** Out of 126 teams with [Humans to Mars](https://github.com/muhammadibrahim313/Humans-to-Mars). [Live](https://humans-to-mars.streamlit.app/)
-- **2nd, Women's Health Hackathon.** With [PeriodCare](https://github.com/muhammadibrahim313/PeriodCare).
+- **2nd, Women's Health Hackathon.** Team B-taji at the first edition, with [PeriodCare](https://github.com/muhammadibrahim313/PeriodCare). [Result](https://ibrahimqasmi.com/certificates/womens-health-result.jpg)
 - **2nd, WordSprint Hackathon.** With [WP Maintenance Pro](https://github.com/muhammadibrahim313/WP-Maintenance-Pro), a WordPress plugin.
 - **Most Liked Post, Co-Creating with GPT-5.** Across 785 teams with [Aurora AI](https://github.com/muhammadibrahim313/aurora-ai).
 - **Top 6 finalist, Aria & Allegro Multimodal Hackathon.** With [Pulse & Prism](https://aria-and-allegro-hack.streamlit.app/).
