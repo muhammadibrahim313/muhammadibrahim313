@@ -133,6 +133,7 @@ Certificates, photos and 34 of the hackathons, one by one: [ibrahimqasmi.com](ht
 - **Host, organizer and judge** of three competitions: [OBSCURA](https://www.kaggle.com/competitions/obscura) (satellite AI on Kaggle), [StormCost](https://www.kaggle.com/competitions/storm-cost/overview) (NLP on Kaggle) and the [WebMind Innovation Hackathon](https://webmind-innovation-hackathon.devpost.com/) (256 participants).
 - **Trainer, mentor and judge, PEC / NCEAC-HEC** generative AI cohorts. 2,000+ engineering professionals trained at PEC, and three HEC cohorts with 900+ project submissions. [Certificate](https://quiz.ideagist.com/ideagist-certificate/?cert_hash=215c0ff5a37accd3). Watch: [a voice assistant from scratch](https://www.youtube.com/watch?v=4gPhVVLUyEM), [cleaning data and fine-tuning](https://www.youtube.com/watch?v=k9wvxjB7Y-I), [AI agents with n8n](https://www.youtube.com/watch?v=kHUx3yBPe6I) ([workflow](https://github.com/muhammadibrahim313/Genai-Class-n8n))
 - **Section leader, Code in Place** at Stanford University, 2026.
+- **Local judge, NASA Space Apps Challenge** 2026, Faisalabad.
 - **Workshop instructor, iCodeGuru.** Python and AI for 500+ students.
 - **IELTS trainer** in a [five-week evening course](https://docs.google.com/spreadsheets/d/1yBLoG2HLaSK4049EbX3NKPrGURE1-tEoZ5X8R9HyLcg/edit?gid=1295405553#gid=1295405553) for scholarship applicants, 2026.
 - **Guest speaker** at UET Lahore, Information Technology University (ITU) and Data Seekho on generative AI, AI agents and learning through Kaggle.
