@@ -97,7 +97,7 @@ Every public Kaggle notebook I've written is mirrored in [kaggle-workbooks](http
 
 ## Hackathons
 
-7x international winner across 50+ hackathons.
+7x international winner across 50+ hackathons and competitions.
 
 - **1st, Cursor x Replit Hackathon.** Out of 109 teams with [PeriodCare](https://github.com/muhammadibrahim313/PeriodCare), a menstrual health platform. [Live](https://period-care.netlify.app/)
 - **1st at ULEFUSA and 2nd overall, Pak Angels Generative AI Hackathon.** With [Dr. Well](https://github.com/muhammadibrahim313/dr_well), an AI health dashboard. [Live](https://dr-well.streamlit.app/)
