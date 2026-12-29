@@ -113,6 +113,7 @@ Photos and the full list: [ibrahimqasmi.com](https://ibrahimqasmi.com/#hackathon
 - **Trainer, mentor and judge, PEC / NCEAC-HEC** generative AI cohorts. 2,000+ engineering professionals trained and 330+ hackathon submissions judged. Watch: [a voice assistant from scratch](https://www.youtube.com/watch?v=4gPhVVLUyEM), [cleaning data and fine-tuning](https://www.youtube.com/watch?v=k9wvxjB7Y-I), [AI agents with n8n](https://www.youtube.com/watch?v=kHUx3yBPe6I) ([workflow](https://github.com/muhammadibrahim313/Genai-Class-n8n))
 - **Section leader, Code in Place** at Stanford University, 2026.
 - **Workshop instructor, iCodeGuru.** Python and AI for 500+ students.
+- **IELTS trainer** in a [five-week evening course](https://docs.google.com/spreadsheets/d/1yBLoG2HLaSK4049EbX3NKPrGURE1-tEoZ5X8R9HyLcg/edit?gid=1295405553#gid=1295405553) for scholarship applicants, 2026.
 - **Guest speaker** at UET Lahore and Data Seekho on generative AI, AI agents and learning through Kaggle.
 
 ## Research
