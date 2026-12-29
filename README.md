@@ -158,6 +158,7 @@ Research code: [CPM-Bench](https://github.com/muhammadibrahim313/cpm-bench) · [
 
 ## Learn with me
 
+- [Teaching sessions](https://github.com/muhammadibrahim313/teaching-sessions): all my classes on generative AI, fine-tuning and AI agents, with recordings and code.
 - [GRIT](https://github.com/muhammadibrahim313/GRIT): zero to job-ready in data science.
 - [ML interview questions](https://github.com/muhammadibrahim313/ml-interview-questions-challenge): 150 multiple-choice ML and DS questions.
 - [90-day DSA + data science roadmap](https://github.com/muhammadibrahim313/90-day-dsa-datascience-roadmap): one plan, one day at a time.
