@@ -1,12 +1,10 @@
 <p align="center">
-  <img width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:020617,50:0c4a6e,100:22d3ee&text=Grandmaster.%20Researcher.%20Builder.&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Sahiwal%20to%20Times%20Square,%20one%20notebook%20at%20a%20time&descSize=16&descAlignY=60&animation=fadeIn"
-    alt="Grandmaster. Researcher. Builder.">
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=22D3EE&center=true&vCenter=true&width=760&lines=3x+Kaggle+Grandmaster,+%231+in+Datasets;Deep+learning+and+medical+AI+research;Hackathons+and+mentoring"
-       alt="typing intro">
+  <a href="https://ibrahimqasmi.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+      <img src="assets/header-light.svg" width="100%" alt="Muhammad Ibrahim Qasmi. Data scientist and 3x Kaggle Grandmaster. I learn in public, build in teams, and teach what I learn.">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
@@ -38,9 +36,16 @@
 
 ## At a glance
 
-| [Kaggle](https://kaggle.ibrahimqasmi.com/ibrahimqasimi) | Research | Hackathons | Mentoring |
-|---|---|---|---|
-| 3x Grandmaster, #1 in Datasets<br>1st place win<br>Gold, silver and bronze medals | Published in Scientific Reports<br>7 preprints / 4 manuscripts under review<br>Deep learning, medical image analysis, LLMs | 7x international winner<br>50+ hackathons<br>Judged and hosted 3+ | Topmate Top 0.1% mentor<br>Featured on Times Square, New York<br>2,000+ professionals trained |
+<table>
+  <tr>
+    <td width="50%"><a href="https://kaggle.ibrahimqasmi.com/ibrahimqasimi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kaggle-dark.svg"><img src="assets/card-kaggle-light.svg" width="100%" alt="Kaggle: 3x Grandmaster, number one in the world in Datasets, gold, silver and bronze medals"></picture></a></td>
+    <td width="50%"><a href="https://research.ibrahimqasmi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-research-dark.svg"><img src="assets/card-research-light.svg" width="100%" alt="Research: published in Scientific Reports, one paper and seven preprints on medical images, ECGs and language models"></picture></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://ibrahimqasmi.com/#hackathons"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hackathons-dark.svg"><img src="assets/card-hackathons-light.svg" width="100%" alt="Hackathons: 7x winner of 50+ hackathons and competitions, judge and host too"></picture></a></td>
+    <td width="50%"><a href="https://topmate.io/ibrahim_qasmi/1438919"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chai-dark.svg"><img src="assets/card-chai-light.svg" width="100%" alt="Mentoring: Chai with Ibrahim, a free 23-minute call for any question, Top 0.1% on Topmate with 281 bookings"></picture></a></td>
+  </tr>
+</table>
 
 ## My Kaggle journey
 
