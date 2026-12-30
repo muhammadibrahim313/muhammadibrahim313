@@ -135,7 +135,7 @@ Certificates, photos and 34 of the hackathons, one by one: [ibrahimqasmi.com](ht
 - **Section leader, Code in Place** at Stanford University, 2026.
 - **Local judge, NASA Space Apps Challenge** 2026, Faisalabad.
 - **Workshop instructor, iCodeGuru.** Python and AI for 500+ students.
-- **IELTS trainer** in a [five-week evening course](https://docs.google.com/spreadsheets/d/1yBLoG2HLaSK4049EbX3NKPrGURE1-tEoZ5X8R9HyLcg/edit?gid=1295405553#gid=1295405553) for scholarship applicants, 2026.
+- **IELTS trainer** in a [five-week evening course](https://docs.google.com/spreadsheets/d/1yBLoG2HLaSK4049EbX3NKPrGURE1-tEoZ5X8R9HyLcg/edit?gid=1295405553#gid=1295405553) of iCodeGuru for scholarship applicants, 2026.
 - **Guest speaker** at UET Lahore, Information Technology University (ITU) and Data Seekho on generative AI, AI agents and learning through Kaggle.
 
 ## Research
