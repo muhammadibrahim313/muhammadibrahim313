@@ -17,35 +17,26 @@
 </p>
 
 <p align="center">
-  <a href="https://ibrahimqasmi.com"><img src="https://img.shields.io/badge/Website-ibrahimqasmi.com-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white"></a>
-  <a href="https://research.ibrahimqasmi.com"><img src="https://img.shields.io/badge/Research-portfolio-111827?style=flat-square&logo=readthedocs&logoColor=white"></a>
-  <a href="https://scholar.google.com/citations?user=vo4psiEAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white"></a>
-  <a href="https://orcid.org/0009-0006-5392-0873"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white"></a>
-  <a href="https://kaggle.ibrahimqasmi.com/ibrahimqasimi"><img src="https://img.shields.io/badge/Kaggle-3x%20Grandmaster-20BEFF?style=flat-square&logo=kaggle&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/ibrahimqasmi313/"><img src="https://img.shields.io/badge/LinkedIn-ibrahimqasmi313-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://linktr.ee/ibrahim_qasmi"><img src="https://img.shields.io/badge/Linktree-ibrahim__qasmi-43E55E?style=flat-square&logo=linktree&logoColor=black"></a>
-  <a href="https://medium.com/@ibrahim313"><img src="https://img.shields.io/badge/Medium-@ibrahim313-000000?style=flat-square&logo=medium&logoColor=white"></a>
-  <a href="https://devpost.com/oppoibrahim23"><img src="https://img.shields.io/badge/Devpost-hackathons-003E54?style=flat-square&logo=devpost&logoColor=white"></a>
-  <a href="https://topmate.io/ibrahim_qasmi"><img src="https://img.shields.io/badge/Topmate-Top%200.1%25%20mentor-E44332?style=flat-square"></a>
-</p>
-
-<p align="center">
-  <a href="https://committers.top/pakistan#muhammadibrahim313"><img src="https://user-badge.committers.top/pakistan/muhammadibrahim313.svg" alt="committers.top badge"></a>
-  <img src="https://komarev.com/ghpvc/?username=muhammadibrahim313&label=Profile%20views&color=0ea5e9&style=flat-square" alt="profile views">
+  <a href="https://ibrahimqasmi.com"><b>Website</b></a> ·
+  <a href="https://research.ibrahimqasmi.com"><b>Research</b></a> ·
+  <a href="https://ibrahimqasmi.com/Ibrahim-Qasmi-CV.pdf"><b>CV</b></a> ·
+  <a href="https://kaggle.ibrahimqasmi.com/ibrahimqasimi">Kaggle</a> ·
+  <a href="https://www.linkedin.com/in/ibrahimqasmi313/">LinkedIn</a> ·
+  <a href="https://scholar.google.com/citations?user=vo4psiEAAAAJ">Google Scholar</a> ·
+  <a href="https://orcid.org/0009-0006-5392-0873">ORCID</a> ·
+  <a href="https://medium.com/@ibrahim313">Medium</a> ·
+  <a href="https://devpost.com/oppoibrahim23">Devpost</a> ·
+  <a href="https://linktr.ee/ibrahim_qasmi">Linktree</a>
 </p>
 
 ## At a glance
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://kaggle.ibrahimqasmi.com/ibrahimqasimi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kaggle-dark.svg"><img src="assets/card-kaggle-light.svg" width="100%" alt="Kaggle: 3x Grandmaster, number one in the world in Datasets, gold, silver and bronze medals"></picture></a></td>
-    <td width="50%"><a href="https://research.ibrahimqasmi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-research-dark.svg"><img src="assets/card-research-light.svg" width="100%" alt="Research: published in Scientific Reports, one paper and seven preprints on medical images, ECGs and language models"></picture></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://ibrahimqasmi.com/#hackathons"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hackathons-dark.svg"><img src="assets/card-hackathons-light.svg" width="100%" alt="Hackathons: 7x winner of 50+ hackathons and competitions, judge and host too"></picture></a></td>
-    <td width="50%"><a href="https://topmate.io/ibrahim_qasmi/1438919"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chai-dark.svg"><img src="assets/card-chai-light.svg" width="100%" alt="Mentoring: Chai with Ibrahim, a free 23-minute call for any question, Top 0.1% on Topmate with 281 bookings"></picture></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://kaggle.ibrahimqasmi.com/ibrahimqasimi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kaggle-dark.svg"><img src="assets/card-kaggle-light.svg" width="49%" alt="Kaggle: 3x Grandmaster, number one in the world in Datasets, gold, silver and bronze medals"></picture></a>
+  <a href="https://research.ibrahimqasmi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-research-dark.svg"><img src="assets/card-research-light.svg" width="49%" alt="Research: published in Scientific Reports, one paper and seven preprints on medical images, ECGs and language models"></picture></a>
+  <a href="https://ibrahimqasmi.com/#hackathons"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hackathons-dark.svg"><img src="assets/card-hackathons-light.svg" width="49%" alt="Hackathons: 7x winner of 50+ hackathons and competitions, judge and host too"></picture></a>
+  <a href="https://topmate.io/ibrahim_qasmi/1438919"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chai-dark.svg"><img src="assets/card-chai-light.svg" width="49%" alt="Mentoring: Chai with Ibrahim, a free 23-minute call for any question, Top 0.1% on Topmate with 281 bookings"></picture></a>
+</p>
 
 ## My Kaggle journey
 
@@ -71,7 +62,7 @@
 
 <p align="center">
   Topmate picked me as one of its <b>Top 0.1% mentors</b> worldwide and put me on a billboard in Times Square.
-  500+ hours of one-to-one mentoring on Kaggle, data science and careers. <a href="https://topmate.io/ibrahim_qasmi">Book a session</a>.
+  500+ hours of one-to-one mentoring on Kaggle, data science and careers. <a href="https://topmate.io/ibrahim_qasmi/1438919">Chai with Ibrahim</a> is a free call of 23 minutes.
 </p>
 
 ## What I do
@@ -227,6 +218,6 @@ I also write on [Medium](https://medium.com/@ibrahim313) about Kaggle, shipping 
 ## Let's talk
 
 Research collaborations, PhD conversations, Kaggle teams or a mentoring call, I'm up for all of it.
-Email me at ibrahimqasmi00@gmail.com, find everything on [Linktree](https://linktr.ee/ibrahim_qasmi), follow my work on [Kaggle](https://kaggle.ibrahimqasmi.com/ibrahimqasimi), connect on [LinkedIn](https://www.linkedin.com/in/ibrahimqasmi313/) or book a call on [Topmate](https://topmate.io/ibrahim_qasmi).
+Email me at ibrahimqasmi00@gmail.com, find everything on [Linktree](https://linktr.ee/ibrahim_qasmi), follow my work on [Kaggle](https://kaggle.ibrahimqasmi.com/ibrahimqasimi), connect on [LinkedIn](https://www.linkedin.com/in/ibrahimqasmi313/) or take a free call: [Chai with Ibrahim](https://topmate.io/ibrahim_qasmi/1438919).
 
 <p align="center"><sub>Shipping something every day.</sub></p>
