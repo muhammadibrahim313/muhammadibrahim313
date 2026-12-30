@@ -91,7 +91,7 @@
 - **US$1,000 Solafune Award, Precipitation Nowcasting From Space.** For a technical write-up on satellite rainfall modelling, plus team bronze. [Write-up](https://community.solafune.com/competitions/f87811b8-1964-4f4b-84b3-6fddd67ec4b1?menu=discussion&topicId=70544ec9-0e55-4bea-8f0c-078e5f49d845)
 - **Top 1%, Predicting Loan Payback (Kaggle Playground).** 20th of 3,700+.
 
-Competitive programming: UC Berkeley CALICO Fall 2024 (Bronze Tier), MIT Winter Informatics 2025 (65th of 500+ teams), Harvard CS50x Puzzle Day (9/9), Meta Hacker Cup 2024 and 2025, Advent of Code 2024.
+Competitive programming: UC Berkeley CALICO Fall 2024 (Bronze Tier), MIT Winter Informatics 2025 (65th of 500+ teams), Harvard CS50x Puzzle Day (9/9), Meta Hacker Cup 2024 and 2025, [Advent of Code 2024](https://adventofcode.com/2024/leaderboard) (22nd in the world).
 
 Every public Kaggle notebook I've written is mirrored in [kaggle-workbooks](https://github.com/muhammadibrahim313/kaggle-workbooks).
 
