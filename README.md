@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <b>Exploring PhD positions for Fall 2027</b> · open to research collaborations
+  <b>Looking for a PhD position, Fall 2027 or Spring 2028</b> · open to research collaborations
 </p>
 
 <p align="center">
@@ -123,8 +123,6 @@ Certificates, photos and 34 of the hackathons, one by one: [ibrahimqasmi.com](ht
 - **Guest speaker** at UET Lahore, Information Technology University (ITU) and Data Seekho on generative AI, AI agents and learning through Kaggle.
 
 ## Research
-
-**Exploring PhD positions for Fall 2027. Open to research collaborations.**
 
 My research is in deep learning, mostly medical image analysis and explainable AI for healthcare, plus efficient fine-tuning of language models and applied ML on real-world data.
 
