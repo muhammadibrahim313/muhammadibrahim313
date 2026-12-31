@@ -38,20 +38,8 @@
   <a href="https://topmate.io/ibrahim_qasmi/1438919"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chai-dark.svg"><img src="assets/card-chai-light.svg" width="49%" alt="Mentoring: Chai with Ibrahim, a free 23-minute call for any question, Top 0.1% on Topmate with 281 bookings"></picture></a>
 </p>
 
-## My Kaggle journey
-
 <p align="center">
-  <a href="https://kaggle.ibrahimqasmi.com/journey">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
-      <img src="assets/journey-light.svg" width="100%" alt="Datasets Expert on 10 April 2024, 3x Grandmaster on 30 May 2024, first in the world in Datasets on 4 June 2026">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  From 392nd to first in the world. Three Grandmaster titles in 50 days, and two years later number one.<br>
-  <a href="https://kaggle.ibrahimqasmi.com/journey">The whole journey, in the posts I wrote on the way</a>
+  <a href="https://kaggle.ibrahimqasmi.com/journey">How I got from 392nd to first in the world on Kaggle</a>
 </p>
 
 ## Times Square, New York
