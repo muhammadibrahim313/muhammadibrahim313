@@ -166,6 +166,7 @@ Research code: [CPM-Bench](https://github.com/muhammadibrahim313/cpm-bench) · [
 - [LLM foundations](https://github.com/muhammadibrahim313/llm-foundations-stanford-series): a weekly path through the Stanford series.
 - [Docker for data scientists](https://github.com/muhammadibrahim313/docker-for-data-scientists): only the Docker you actually need.
 - [Python bootcamp](https://github.com/muhammadibrahim313/Python-for-beginners-bootcamp-iCodeGuru): 4 weeks of Python for beginners.
+- [Small Streamlit apps](https://github.com/muhammadibrahim313/small-streamlit-apps): five small apps from when I was learning, each with one thing to learn from.
 
 I also write on [Medium](https://medium.com/@ibrahim313) about Kaggle, shipping models and NLP.
 
