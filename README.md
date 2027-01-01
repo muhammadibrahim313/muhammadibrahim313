@@ -29,6 +29,10 @@
   <a href="https://linktr.ee/ibrahim_qasmi">Linktree</a>
 </p>
 
+<p align="center">
+  <a href="https://committers.top/pakistan#muhammadibrahim313"><img src="https://user-badge.committers.top/pakistan/muhammadibrahim313.svg" alt="My rank among the GitHub users of Pakistan by commits, from committers.top"></a>
+</p>
+
 ## At a glance
 
 <p align="center">
