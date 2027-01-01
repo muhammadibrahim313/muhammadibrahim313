@@ -211,4 +211,7 @@ I also write on [Medium](https://medium.com/@ibrahim313) about Kaggle, shipping 
 Research collaborations, PhD conversations, Kaggle teams or a mentoring call, I'm up for all of it.
 Email me at ibrahimqasmi00@gmail.com, find everything on [Linktree](https://linktr.ee/ibrahim_qasmi), follow my work on [Kaggle](https://kaggle.ibrahimqasmi.com/ibrahimqasimi), connect on [LinkedIn](https://www.linkedin.com/in/ibrahimqasmi313/) or take a free call: [Chai with Ibrahim](https://topmate.io/ibrahim_qasmi/1438919).
 
-<p align="center"><sub>Shipping something every day.</sub></p>
+<p align="center">
+  <sub>Shipping something every day.</sub><br><br>
+  <img src="https://komarev.com/ghpvc/?username=muhammadibrahim313&label=Visits&color=555555&style=flat-square" alt="How often this profile was opened">
+</p>
