@@ -116,6 +116,7 @@ Certificates, photos and 34 of the hackathons, one by one: [ibrahimqasmi.com](ht
 
 - **[OpenBuds for macOS](https://github.com/muhammadibrahim313/openbuds-macos).** Two Mac apps in Swift for my Ronin Glaze earbuds: the battery of each earbud, equalizer curves, and voice notes written down on the Mac itself.
 - **[My Kaggle](https://github.com/muhammadibrahim313/my-kaggle).** The code of [kaggle.ibrahimqasmi.com](https://kaggle.ibrahimqasmi.com), which turns my notebooks and datasets into a website.
+- **Video models on a laptop.** I run MovieRoll on my MacBook and sent a [pull request](https://github.com/Tencent-Hunyuan/MovieRoll/pull/62) that saves memory on Apple Silicon. It is open and waits for review.
 
 ## Hosting, judging and teaching
 
