@@ -112,6 +112,10 @@ Certificates, photos and 34 of the hackathons, one by one: [ibrahimqasmi.com](ht
 
 </details>
 
+## Building now
+
+- **[OpenBuds for macOS](https://github.com/muhammadibrahim313/openbuds-macos).** Two Mac apps in Swift for my Ronin Glaze earbuds: the battery of each earbud, equalizer curves, and voice notes written down on the Mac itself.
+
 ## Hosting, judging and teaching
 
 - **Host, organizer and judge** of three competitions: [OBSCURA](https://www.kaggle.com/competitions/obscura) (satellite AI on Kaggle), [StormCost](https://www.kaggle.com/competitions/storm-cost/overview) (NLP on Kaggle) and the [WebMind Innovation Hackathon](https://webmind-innovation-hackathon.devpost.com/) (256 participants).
