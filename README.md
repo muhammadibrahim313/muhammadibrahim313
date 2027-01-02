@@ -115,6 +115,7 @@ Certificates, photos and 34 of the hackathons, one by one: [ibrahimqasmi.com](ht
 ## Building now
 
 - **[OpenBuds for macOS](https://github.com/muhammadibrahim313/openbuds-macos).** Two Mac apps in Swift for my Ronin Glaze earbuds: the battery of each earbud, equalizer curves, and voice notes written down on the Mac itself.
+- **[My Kaggle](https://github.com/muhammadibrahim313/my-kaggle).** The code of [kaggle.ibrahimqasmi.com](https://kaggle.ibrahimqasmi.com), which turns my notebooks and datasets into a website.
 
 ## Hosting, judging and teaching
 
