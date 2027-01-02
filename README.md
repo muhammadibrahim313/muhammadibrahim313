@@ -33,7 +33,7 @@
 
 <p align="center">
   <a href="https://kaggle.ibrahimqasmi.com/ibrahimqasimi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kaggle-dark.svg"><img src="assets/card-kaggle-light.svg" width="49%" alt="Kaggle: 3x Grandmaster, number one in the world in Datasets, gold, silver and bronze medals"></picture></a>
-  <a href="https://research.ibrahimqasmi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-research-dark.svg"><img src="assets/card-research-light.svg" width="49%" alt="Research: published in Scientific Reports, one paper and seven preprints on medical images, ECGs and language models"></picture></a>
+  <a href="https://research.ibrahimqasmi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-research-dark.svg"><img src="assets/card-research-light.svg" width="49%" alt="Research: two published papers, in Information and Scientific Reports, and seven preprints on medical images, ECGs and language models"></picture></a>
   <a href="https://ibrahimqasmi.com/#hackathons"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hackathons-dark.svg"><img src="assets/card-hackathons-light.svg" width="49%" alt="Hackathons: 7x winner of 50+ hackathons and competitions, judge and host too"></picture></a>
   <a href="https://topmate.io/ibrahim_qasmi/1438919"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chai-dark.svg"><img src="assets/card-chai-light.svg" width="49%" alt="Mentoring: Chai with Ibrahim, a free 23-minute call for any question, Top 0.1% on Topmate with 281 bookings"></picture></a>
 </p>
@@ -128,6 +128,7 @@ My research is in deep learning, mostly medical image analysis and explainable A
 
 **Published**
 
+- [ABCDE-Guided Skin Lesion Classification and Clinical Report Generation Using a Fine-Tuned Medical Vision–Language Model](https://www.mdpi.com/2078-2489/18/1/32), Information, 2027, first author
 - [DATE: domain-aware transformer ensembles for reliable extremism detection in social media](https://doi.org/10.1038/s41598-026-80011-4), Scientific Reports, 2026
 
 **Preprints**
@@ -140,7 +141,7 @@ My research is in deep learning, mostly medical image analysis and explainable A
 - [Multi-family explainable AI for diabetic retinopathy](https://www.preprints.org/manuscript/202605.1128) · [Code](https://github.com/muhammadibrahim313/multi-family-xai-diabetic-retinopathy)
 - [Frozen self-supervised features for copy-move forgery in biomedical images](https://www.preprints.org/manuscript/202605.0174)
 
-Plus 4 manuscripts under review or in revision.
+Plus 3 manuscripts under review or in revision.
 
 Research code: [CPM-Bench](https://github.com/muhammadibrahim313/cpm-bench) · [Neural Hydrology Explorer](https://github.com/muhammadibrahim313/neural-hydrology-explorer) · [AkkadNMT-75K](https://github.com/muhammadibrahim313/AkkadNMT-75K-reproducibility-package) · [Steering an LLM at inference time](https://github.com/muhammadibrahim313/Steering-an-LLM-at-inference-time). Everything else is on my [research portfolio](https://research.ibrahimqasmi.com).
 
